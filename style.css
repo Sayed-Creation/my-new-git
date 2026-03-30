@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: ;
+}
+.card{
+    width: 450px;
+    padding: 20px;
+    background-color: aqua;
+    color: black;
+}
+.text{
+    background-color: aquamarine;
+    color: black;
+    width: 450px;
+    padding: 20px;
+
+}
+.btn{
+    width: 450px;
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    justify-content: center;
+}
+.btn button{
+    padding: 10px;
+    background-color: violet;
+    color: black;
+    display: block;
+    border: none;
+    border-radius: 5px;
+}
